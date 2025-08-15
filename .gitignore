@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# gTTS temp files
+temp_chunk_*.mp3
+final_audio_*.mp3
