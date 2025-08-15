@@ -7,6 +7,9 @@ This project is a simple web application built with Python Flask to convert text
 ## 🖼️ Preview
 <img width="1701" height="819" alt="image" src="https://github.com/user-attachments/assets/94dd7bb1-0664-4630-8744-cb2ce685cb34" />
 <img width="1676" height="821" alt="image" src="https://github.com/user-attachments/assets/de1a7262-845f-4ad9-8a5e-91db23e05eab" />
+<img width="1680" height="846" alt="image" src="https://github.com/user-attachments/assets/2fd85fc7-d977-4e44-ad86-ec49c1c3fe42" />
+
+Result
 [e2d4f488-41a6-4be4-b8f7-42dbeb96c1c4.mp3](https://github.com/user-attachments/files/21789891/e2d4f488-41a6-4be4-b8f7-42dbeb96c1c4.mp3)
 
 ---
